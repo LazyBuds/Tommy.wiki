@@ -1,5 +1,5 @@
 ## **Welcome to the tommy wiki!**
-### <a href="https://lazybuds.xyz./tommy">  ℹ About Tommy</a> <br> 
+### <a href="https://github.com/sanket-16/tommy/wiki/About-Tommy">  ℹ About Tommy</a> <br> 
 ***
 
 ### <a href="https://lazybuds.xyz./tommy">👷‍♀️ Basic Setup</a> <br>
