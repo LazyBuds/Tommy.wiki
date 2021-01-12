@@ -17,6 +17,10 @@ Features include:
 * Anime Commands
 * Fun Commands
 
+## Add Tommy to Your Server
+We have no minimum requirements for membercount in the server. <br>
+https://discord.com/api/oauth2/authorize?client_id=697463492457922571&permissions=2147483639&redirect_uri=https%3A%2F%2Fwww.lazybuds.xyz%2Ftommy&response_type=code&scope=identify%20bot
+> If you don't see your server please make sure you are logged in to the correct discord account.
 
 ## Report Users/Features
 Report misuse of bot and its features on our [support server](https://discord.com/invite/A2SPMjZ) or our [mail](mailto:contact@lazybuds.xyz).
