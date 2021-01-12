@@ -2,9 +2,6 @@
 ### <a href="https://github.com/sanket-16/tommy/wiki/About-Tommy">  ℹ About Tommy</a> <br> 
 ***
 
-### <a href="https://github.com/sanket-16/tommy/wiki/Basic-Setup">👷‍♀️ Basic Setup</a> <br>
-***
-
 ### <a href="https://github.com/sanket-16/tommy/wiki/Moderation">🛠 Moderation</a> <br>
 ***
 
