@@ -11,7 +11,7 @@ Features include:
   * Customisable Welcome Card
   * Custom Messages
   * Variables included.
-* Customization(including disabling specific commands in specific channels and prefix)
+* Customisation(including disabling specific commands in specific channels and prefix)
 * Captcha Verification  System
 * Anime Commands
 * Fun commands
