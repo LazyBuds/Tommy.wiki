@@ -8,7 +8,7 @@ Features include:
   * Message edit/delete
   * Nickname change 
 * Customisable Welcomer
-  * Custom/Random Images
+  * Customisable Welcome Card
   * Custom Messages
   * Variables included.
 * Customization(including disabling specific commands in specific channels and prefix)
@@ -16,3 +16,4 @@ Features include:
 * Anime Commands
 * Fun commands
 
+## Report Users/Features
