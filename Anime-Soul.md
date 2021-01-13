@@ -1,4 +1,5 @@
-Arguments in syntax surrounded by `<>` are **compulsory** and arguments surrounded by `[]` are **optional**.
+Arguments in syntax surrounded by `<>` are **compulsory** and arguments surrounded by `[]` are **optional**. <br>
+If you are not familiar with Animesoul/Shoob or thier cardping please visit https://animesoul.com . 
 ***
 
 ### shoob
