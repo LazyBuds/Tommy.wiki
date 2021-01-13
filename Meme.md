@@ -1,6 +1,14 @@
 Arguments in syntax surrounded by `<>` are **compulsory** and arguments surrounded by `[]` are **optional**. Please don't use brackets while using the commands.
 ***
 
+### discord
+Create fake screenshots hqhq xd.
+> Syntax <br>
+
+`{prefix}discord <@user> <text>`
+
+***
+
 ### brazzers
 Want to make some spicy pictures?
 > Syntax <br>
@@ -145,8 +153,89 @@ That's a wrong turn.
 `{prefix}drift <@user> <text1> | <text2>`
 ***
 
-### notshow
+### sehwag
 Grandparent selfie of a indian cricketer.
 > Syntax <br>
 
 `{prefix}sehwag <text1> | <text2>`
+***
+
+### wholesome
+Make it wholesome and full of hearts.
+> Syntax <br>
+
+`{prefix}wholesome <@user/image/image link>`
+***
+
+### rip
+Rest in Peace.
+> Syntax <br>
+
+`{prefix}rip <@user/image/image link>`
+***
+
+### affect
+This doesn't affect my baby.
+> Syntax <br>
+
+`{prefix}affect <@user/image/image link>`
+***
+
+### always
+It has always been.
+> Syntax <br>
+
+`{prefix}always <@user>`
+***
+
+### fc
+Friendship is now ended.😔✋
+> Syntax <br>
+
+`{prefix}fc <@user1> | <@user2>`
+***
+
+### batslap
+Batslap a user.
+> Syntax <br>
+
+`{prefix}batslap <@user>`
+***
+
+### dpbattle
+Have a discord profile picture battle. 😏
+> Syntax <br>
+
+`{prefix}batslap <time> <@user1> <@user2>`
+> Details 
+
+Time can be written in format of 10s/10m/10h.
+***
+
+### changemymind
+The earth is flat. 🌚
+> Syntax <br>
+
+`{prefix}changemymind <text>`
+***
+
+### tt
+Make trump tweet something.
+> Syntax <br>
+
+`{prefix}tweet <text>`
+***
+
+### kanna
+Get a note from kanna.
+> Syntax <br>
+
+`{prefix}kanna <text>`
+***
+
+### clyde
+Get a essage from our dear friend clyde.
+> Syntax <br>
+
+`{prefix}clyde <@user>`
+
