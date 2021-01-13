@@ -1,6 +1,16 @@
 Arguments in syntax surrounded by `<>` are **compulsory** and arguments surrounded by `[]` are **optional**. Please don't use brackets while using the commands.
 ***
 
+### mute
+Mute a user in the server.
+> Syntax <br>
+
+`{prefix}mute <@user/user id> [time] [reason]`
+> Details <br>
+
+Time can be written in format of 10s/10m/10h.
+***
+
 ### kick
 Kick a user from the server.
 > Syntax <br>
@@ -48,6 +58,10 @@ Lockdown a channel in the server.
 > Syntax <br>
 
 `{prefix}lockdown <#channel/channel id>`
+> Aliases <br>
+
+* lockdown
+* lock
 ***
 
 ### settings
