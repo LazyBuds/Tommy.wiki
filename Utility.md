@@ -24,8 +24,29 @@ Want new memes added to tommy? Hit us up with the template links we will conside
 `{prefix}feedback <content>`
 ***
 
-### feedback
-Give feedback on the bot.
+### support
+Get the link to the support server.
 > Syntax <br>
 
-`{prefix}feedback <content>`
+`{prefix}support`
+***
+
+### botinfo
+Gives details about the bot.
+> Syntax <br>
+
+`{prefix}botinfo`
+***
+
+### invite
+Get the invite link of the bot.
+> Syntax <br>
+
+`{prefix}invite`
+***
+
+### channelstats
+Stats of a particular channel.
+> Syntax <br>
+
+`{prefix}channelstats [#channel/channel id]`
